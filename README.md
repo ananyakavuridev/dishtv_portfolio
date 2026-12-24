@@ -1,4 +1,3 @@
-GANGGG 😭 Say less. Here's your actual README — written for **DISH TV**, with the concept, projects, design direction, setup instructions and GitHub Pages deployment. You can paste this directly into `README.md`.
 
 \# DISH TV — Personal Portfolio\
 \
