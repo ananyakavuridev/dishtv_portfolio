@@ -26,6 +26,7 @@ const galleryStep = 90
 const introStorageKey = 'ananya-portfolio-transmission-seen'
 const sceneIds = ['top', 'work', 'about', 'creative', 'contact'] as const
 const sceneNames = ['HOME / INTRODUCTION', 'SELECTED PROJECTS', 'THE HUMAN SYSTEM', 'CREATIVE LAB', 'ABOUT / CONTACT']
+const assetUrl = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`
 
 function sceneFromHash(hash: string) {
   const hashId = hash.replace(/^#/, '')
@@ -45,25 +46,25 @@ const artworks: Artwork[] = [
   {
     title: 'Marie Curie',
     type: 'Editorial / scientific poster',
-    image: '/assets/marie-curie.png',
+    image: assetUrl('marie-curie.png'),
     alt: 'Original monochrome Marie Curie editorial and scientific poster',
   },
   {
     title: 'SLUMBER',
     type: 'Graphic design',
-    image: '/assets/slumber.png',
+    image: assetUrl('slumber.png'),
     alt: 'Original colourful SLUMBER design with floating illustrations',
   },
   {
     title: 'Futuristic Circuit Blueprint',
     type: 'T-shirt graphic',
-    image: '/assets/circuit-blueprint.png',
+    image: assetUrl('circuit-blueprint.png'),
     alt: 'Original black T-shirt design with a futuristic white circuit blueprint',
   },
   {
     title: 'CHASE',
     type: 'Cinema graphic',
-    image: '/assets/chase.png',
+    image: assetUrl('chase.png'),
     alt: 'Original orange cinema and popcorn-themed CHASE graphic',
   },
 ]
@@ -420,7 +421,7 @@ function App() {
             <figure className="hero-photo-window">
               <span className="photo-window-meta"><i /> SUBJECT / 001</span>
               <div className="photo-window-screen">
-                <img src="/assets/profile.png" alt="Portrait of Ananya" />
+                <img src={assetUrl('profile.png')} alt="Portrait of Ananya" />
                 <span className="photo-corner photo-corner-a" aria-hidden="true" />
                 <span className="photo-corner photo-corner-b" aria-hidden="true" />
                 <span className="photo-scanline" aria-hidden="true" />
